@@ -1,0 +1,2 @@
+This is the second sample text file.
+It will be merged with sample.txt in question 8.

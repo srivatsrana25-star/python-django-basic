@@ -1,0 +1,4 @@
+Python is a versatile and beginner-friendly programming language.
+File handling in Python allows you to read, write, and modify files easily.
+Learning Python opens doors to web development, data science, and automation.
+Practice Python every day to build strong programming fundamentals.

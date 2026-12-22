@@ -1,0 +1,25 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime-generated files from exercises
+08_File_Handling/user_sentences.txt
+08_File_Handling/append_demo.txt
+08_File_Handling/sample_replaced.txt
+08_File_Handling/merged_output.txt
+08_File_Handling/sample_backup.txt
+09_Error_Handling/cleanup_demo.txt
+09_Error_Handling/error_log.txt
+13_Final_Assessment/tasks.json
+13_Final_Assessment/accounts.json
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
